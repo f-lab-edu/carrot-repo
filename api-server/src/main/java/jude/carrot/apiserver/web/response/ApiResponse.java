@@ -1,11 +1,10 @@
-package jude.carrot.apiserver.common.dto.response;
+package jude.carrot.apiserver.web.response;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
 import lombok.Builder;
 import lombok.Getter;
-import org.springframework.boot.autoconfigure.EnableAutoConfiguration;
 
-import static jude.carrot.apiserver.common.status.Status.SUCCESS;
+import static jude.carrot.apiserver.service.status.Status.SUCCESS;
 
 @Getter
 @Builder

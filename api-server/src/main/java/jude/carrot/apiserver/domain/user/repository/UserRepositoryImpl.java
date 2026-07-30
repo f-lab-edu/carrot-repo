@@ -25,4 +25,9 @@ public class UserRepositoryImpl implements UserRepository{
                 .build();
         userJpaRepository.save(user);
     }
+
+    @Override
+    public Optional<User> findById(Long id) {
+        return userJpaRepository.findById(id);
+    }
 }

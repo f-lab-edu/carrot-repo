@@ -9,4 +9,6 @@ public interface UserRepository {
     Optional<User> findUser(String email);
 
     void save(String email, String encodePassword);
+
+    Optional<User> findById(Long id);
 }

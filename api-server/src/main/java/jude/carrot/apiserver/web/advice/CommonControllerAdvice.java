@@ -1,9 +1,8 @@
-package jude.carrot.apiserver.common.web.advice;
+package jude.carrot.apiserver.web.advice;
 
-import jude.carrot.apiserver.common.exception.CustomException;
-import jude.carrot.apiserver.common.dto.response.ApiResponse;
-import jude.carrot.apiserver.common.status.Status;
-import jude.carrot.apiserver.common.web.advice.valid.ValidFailDto;
+import jude.carrot.apiserver.service.exception.CustomException;
+import jude.carrot.apiserver.web.dto.ValidFailDto;
+import jude.carrot.apiserver.web.response.ApiResponse;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -14,7 +13,7 @@ import org.springframework.web.bind.annotation.RestControllerAdvice;
 
 import java.util.List;
 
-import static jude.carrot.apiserver.common.status.Status.*;
+import static jude.carrot.apiserver.service.status.Status.VALID_FAIL;
 
 @RestControllerAdvice
 @Slf4j

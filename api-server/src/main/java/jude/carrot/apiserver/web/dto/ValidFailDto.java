@@ -1,4 +1,4 @@
-package jude.carrot.apiserver.common.web.advice.valid;
+package jude.carrot.apiserver.web.dto;
 
 import lombok.Builder;
 import lombok.Getter;

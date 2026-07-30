@@ -1,6 +1,6 @@
-package jude.carrot.apiserver.common.exception;
+package jude.carrot.apiserver.service.exception;
 
-import jude.carrot.apiserver.common.status.Status;
+import jude.carrot.apiserver.service.status.Status;
 import lombok.Getter;
 import org.springframework.http.HttpStatus;
 
